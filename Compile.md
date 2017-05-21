@@ -1,0 +1,35 @@
+## How to compile and run
+
+There are 2 ways to compile the project
+1. Using Qt Framework Bundle
+2. Using Qt from OS (Only for Linux)
+
+### Using Qt Framework Bundle
+This can be work on Mac, Windows and Linux
+* Clone the project to your local computer
+* Download and install the latest framework based on your architecture here : [download](https://www.qt.io/download-open-source/#section-2)
+* Open Qt Creator and go to 'File' -> 'Open Project'. Navigate to sultan.pro.
+* When show the configuration window, just click on configure
+* Click Run icon at the bottom left of the Qt Creator window.
+
+### Using Qt from OS
+This is for Ubuntu distribution
+* Install requirement software<br>
+`$ sudo apt-get install build-essential qt5-default libqt5sql5-mysql libqt5sql5-sqlite libqt5websockets5-dev libqt5printsupport5 libcups2-dev sqlite3`
+* Clone the project to your local computer
+* CD to root directory project and create a build directory<br>
+`$ mkdir build`
+* CD to build folder<br>
+`$ cd build`
+* run qmake<br>
+`$ qmake ../sultan.pro`
+* run make<br>
+`$ make -j4`
+* run the app<br>
+`$ bin/Sultan.sh`
+
+### Mysql
+Currently the app support for SQlite and Mysql. Using SQlite is the easier way to make the app running. But if you want to use Mysql, it will need several steps :
+* Install mysql server
+* Create a database
+* When start the Sultan app on configuration window. Select database to MySql and setup the value as your mysql setting.
