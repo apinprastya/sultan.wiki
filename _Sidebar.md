@@ -1,2 +1,2 @@
-* [Welcome](https://github.com/apinprastya/sultan/wiki/Welcome)
+* [Home](https://github.com/apinprastya/sultan/wiki/Welcome)
 * [Compile](https://github.com/apinprastya/sultan/wiki/Compile)
