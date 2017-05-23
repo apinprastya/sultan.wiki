@@ -7,6 +7,8 @@ There are 2 ways to compile the project
 ### Using Qt Framework Bundle
 This can be work on Mac, Windows and Linux
 * Clone the project to your local computer
+* On Ubuntu need to install : 
+`$ sudo apt-get install build-essential libcups2-dev`
 * Download and install the latest framework based on your architecture here : [download](https://www.qt.io/download-open-source/#section-2)
 * Open Qt Creator and go to 'File' -> 'Open Project'. Navigate to sultan.pro.
 * When show the configuration window, just click on configure
