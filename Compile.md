@@ -27,6 +27,8 @@ This is for Ubuntu distribution
 `$ qmake ../sultan.pro`
 * run make<br>
 `$ make -j4`
+* add execute permission<br>
+`$ chmod +x bin/Sultan.sh`
 * run the app<br>
 `$ bin/Sultan.sh`
 
