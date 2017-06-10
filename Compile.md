@@ -35,5 +35,4 @@ This is for Ubuntu distribution
 ### Mysql
 Currently the app support for SQlite and Mysql. Using SQlite is the easier way to make the app running. But if you want to use Mysql, it will need several steps :
 * Install mysql server
-* Create a database
 * When start the Sultan app on configuration window. Select database to MySql and setup the value as your mysql setting.
