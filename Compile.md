@@ -24,13 +24,20 @@ This is for Ubuntu distribution
 * CD to build folder<br>
 `$ cd build`
 * run qmake<br>
-`$ qmake ../sultan.pro`
+`$ qmake CONFIG+=debug ../sultan.pro`
 * run make<br>
 `$ make -j4`
 * add execute permission<br>
 `$ chmod +x bin/Sultan.sh`
 * run the app<br>
 `$ bin/Sultan.sh`
+
+### Single binary compile
+By default the project will compile the project separated on each lib (libdb, libserver, libgui, libprint), this setup actually for development purpose because it is easier to track the files. When on release the project can be compile into only 1 file binary which is Sultan file only (no shared library). This can achieve by pass SINGLEBIN option to the config when calling the qmake.<br>
+`$ qmake CONFIG+=release CONFIG+=SINGLEBIN ../sultan.pro`
+<br><br>
+When using the Qt Creator, just go to project -> build steps and add additional arguments on qmake step<br>
+`CONFIG+=SINGLEBIN`
 
 ### Mysql
 Currently the app support for SQlite and Mysql. Using SQlite is the easier way to make the app running. But if you want to use Mysql, it will need several steps :
