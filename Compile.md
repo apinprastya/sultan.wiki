@@ -17,7 +17,7 @@ This can be work on Mac, Windows and Linux
 ### Using Qt from OS
 This is for Ubuntu distribution
 * Install requirement software<br>
-`$ sudo apt-get install build-essential qt5-default libqt5sql5-mysql libqt5sql5-sqlite libqt5websockets5-dev libqt5printsupport5 libcups2-dev sqlite3`
+`$ sudo apt-get install build-essential qt5-default libqt5sql5-mysql libqt5sql5-sqlite libqt5websockets5-dev libqt5printsupport5 libqt5webkit5-dev libcups2-dev sqlite3`
 * Clone the project to your local computer
 * CD to root directory project and create a build directory<br>
 `$ mkdir build`
