@@ -52,7 +52,8 @@ Currently the app support for SQlite and Mysql. Using SQlite is the easier way t
 * Install mysql server
 * When start the Sultan app on configuration window. Select database to MySql and setup the value as your mysql setting.
 
-### Note
+### Note 
 Sultan POS use web view to get OAuth2 login from Google. There are 2 options to use:
 1. QWebView : deprecated since Qt 5.6. If you want to use it on latest version of Qt, please compile it on your own. Or just use Qt 5.5 for easier.
 2. QWebEngineView : on Windows available only on Qt with MVC 2015+ compiler
+Update version 1712xx the oauth request will be send to OS web browser, so no need QWebView or QWebEngine unless the USE_EMBED_BROWSER flag activated
