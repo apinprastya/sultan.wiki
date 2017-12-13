@@ -39,6 +39,13 @@ By default the project will compile the project separated on each lib (libdb, li
 When using the Qt Creator, just go to project -> build steps and add additional arguments on qmake step<br>
 `CONFIG+=SINGLEBIN`
 
+### qmake available flag
+* USE_EMBED_BROWSER : this will use internal browser (QWebView or QWebEngine)
+* USE_WEBENGINE : this can be use when USE_EMBED_BROWSER is activated. Use QWebEngine instead of QWebView.
+* NO_PRINTER_SPOOL : disable printer spool (winspool printer / cups)
+* NO_PRINTER_DEVICE : disable printer device lp (on linux usually /dev/lp or /dev/usb/lp0)
+* USE_LIBUSB : enable printer using libusb (direct send the printer command to usb - no need usb driver on linux)
+
 ### Mysql
 Currently the app support for SQlite and Mysql. Using SQlite is the easier way to make the app running. But if you want to use Mysql, it will need several steps :
 * Install mysql server
