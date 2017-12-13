@@ -40,6 +40,7 @@ When using the Qt Creator, just go to project -> build steps and add additional 
 `CONFIG+=SINGLEBIN`
 
 ### qmake available flag
+* SINGLEBIN : described above
 * USE_EMBED_BROWSER : this will use internal browser (QWebView or QWebEngine)
 * USE_WEBENGINE : this can be use when USE_EMBED_BROWSER is activated. Use QWebEngine instead of QWebView.
 * NO_PRINTER_SPOOL : disable printer spool (winspool printer / cups)
