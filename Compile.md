@@ -1,5 +1,7 @@
 ## How to compile and run
 
+Important: currently the Sultan POS supported by Qt 5.x only. And have no plan of supporting Qt 6.x. For Windows please use Qt MinGW version.
+
 There are 2 ways to compile the project
 1. Using Qt Framework Bundle
 2. Using Qt from OS (Only for Linux)
